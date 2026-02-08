@@ -1,0 +1,49 @@
+
+
+# 🌦️ Modern Weather Dashboard
+
+A sleek, responsive Weather Application built with **React** and **Vite**, utilizing real-time data from the Open-Meteo API.
+
+## 🚀 Features
+
+* **Real-time Search:** Convert any city name into precise weather data using Geocoding.
+* **Dual API Integration:** Demonstrates handling multiple asynchronous data streams (Coordinates + Weather).
+* **Loading States:** Enhanced UX with a custom CSS spinner and conditional rendering.
+* **Responsive Design:** Fully mobile-friendly UI with modern CSS gradients and glassmorphism.
+
+## 🛠️ Tech Stack
+
+* **Frontend:** React.js (Functional Components)
+* **State Management:** `useState` & `useEffect` Hooks
+* **API:** [Open-Meteo API](https://open-meteo.com/) (Geocoding & Forecast)
+* **Styling:** Modern CSS3 (Flexbox, Grid, Animations)
+* **Build Tool:** Vite (for lightning-fast development)
+
+## 🧠 Key Learnings
+
+During this project, I implemented several advanced JavaScript and React concepts:
+
+1. **Asynchronous Programming:** Used `Async/Await` to handle API calls sequentially (fetching coordinates before weather).
+2. **Controlled Components:** Managed search inputs via React state for a "Single Source of Truth."
+3. **Conditional Rendering:** Managed UI transitions between "Loading" and "Data" states.
+4. **Side Effects:** Leveraged the `useEffect` hook to trigger an initial data fetch on component mount.
+
+## 🏗️ How to Run
+
+1. Clone the repository:
+```bash
+git clone https://github.com/yourusername/weather-app.git
+
+```
+
+
+2. Install dependencies:
+```bash
+npm install
+
+```
+
+
+3. Start the development server:
+```bash
+npm run dev
